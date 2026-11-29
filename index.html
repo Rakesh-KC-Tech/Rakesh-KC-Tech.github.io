@@ -207,7 +207,7 @@
           <div class="skill-card spot reveal">
             <div class="skill-icon"><i class="bi bi-git"></i></div>
             <h4>Tools &amp; Deployment</h4>
-            <ul class="tags"><li>Git</li><li>GitHub</li><li>Vercel</li><li>IONOS</li><li>GitHub Pages</li><li>VS Code</li><li>Claude API</li><li>YouTube Data API</li></ul>
+            <ul class="tags"><li>Git</li><li>GitHub</li><li>Vercel</li><li>IONOS</li><li>GitHub Pages</li><li>VS Code</li><li>Claude API</li><li>YouTube Data API</li><li>Resend</li><li>Google Analytics 4</li></ul>
           </div>
         </div>
       </div>
@@ -266,7 +266,8 @@
                 <li>Created a role-based admin dashboard for members, teams, events, documents, news, and audit logs.</li>
                 <li>Secured member data with PostgreSQL Row Level Security; integrated the Clubverse and YouTube APIs and a daily automated news sync.</li>
                 <li>Built an AI-assisted newsroom (Claude API) that drafts articles from YouTube uploads and match results for human review.</li>
-                <li>Shipped 105+ commits and 15 database migrations in one month; deployed on Vercel and IONOS.</li>
+                <li>Added Resend email alerts for new registrations and contact messages, plus Google Analytics 4 and Search Console.</li>
+                <li>Shipped 110+ commits and 15 database migrations; documented the platform with screenshots and a full environment guide.</li>
               </ul>
             </div>
           </div>
@@ -296,27 +297,26 @@
               <a href="https://portal.irvingnepalfc.com" target="_blank" rel="noopener" class="btn btn-ghost">Member portal <i class="bi bi-box-arrow-up-right"></i></a>
             </div>
           </div>
-          <div class="featured-visual" aria-hidden="true">
-            <div class="mock">
-              <div class="mock-bar"><span></span><span></span><span></span><em>portal.irvingnepalfc.com</em></div>
-              <div class="mock-body">
-                <div class="mock-side"><i></i><i></i><i></i><i></i></div>
-                <div class="mock-main">
-                  <div class="mock-row"><b></b><b></b><b></b></div>
-                  <div class="mock-chart"></div>
-                  <div class="mock-lines"><i></i><i></i><i></i></div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <figure class="featured-visual shot">
+            <div class="mock-bar"><span></span><span></span><span></span><em>portal.irvingnepalfc.com/admin</em></div>
+            <img src="assets/portal/admin-overview.jpg" alt="Member portal admin overview showing members, pending approvals, teams, events, and revenue" loading="lazy" />
+            <figcaption>Admin dashboard · shown with demo data</figcaption>
+          </figure>
         </article>
 
         <div class="impact reveal">
-          <div><strong><span class="count" data-to="105">105</span>+</strong><span>Commits shipped</span></div>
+          <div><strong><span class="count" data-to="110">110</span>+</strong><span>Commits shipped</span></div>
           <div><strong><span class="count" data-to="15">15</span></strong><span>Database migrations</span></div>
           <div><strong><span class="count" data-to="56">56</span>+</strong><span>Registered players</span></div>
-          <div><strong><span class="count" data-to="4">4</span></strong><span>API integrations</span></div>
+          <div><strong><span class="count" data-to="5">5</span></strong><span>API integrations</span></div>
         </div>
+
+        <div class="gallery reveal no-print" aria-label="Member portal screenshots">
+          <a href="assets/portal/admin-members.jpg" target="_blank" rel="noopener"><img src="assets/portal/admin-members.jpg" alt="Members table with approval, rejection, and suspension actions" loading="lazy" /><span>Member approvals</span></a>
+          <a href="assets/portal/admin-payments.jpg" target="_blank" rel="noopener"><img src="assets/portal/admin-payments.jpg" alt="Payments list with plans, amounts, and paid or pending status" loading="lazy" /><span>Payments &amp; revenue</span></a>
+          <a href="assets/portal/admin-audit-log.jpg" target="_blank" rel="noopener"><img src="assets/portal/admin-audit-log.jpg" alt="Audit log of admin actions" loading="lazy" /><span>Audit log</span></a>
+        </div>
+        <p class="gallery-note reveal no-print">Screenshots use a demo database, so no real member data is shown.</p>
 
         <!-- Project grid with filters -->
         <div class="filters reveal no-print" role="tablist" aria-label="Filter projects">
@@ -343,9 +343,10 @@
                 <li>Membership plans, renewals, expiration, documents, and announcements</li>
                 <li>Admin dashboard with audit logs of every admin action</li>
                 <li>15 versioned PostgreSQL migrations with Row Level Security policies</li>
+                <li>Google Analytics 4 and Search Console for traffic and search insight</li>
               </ul>
             </details>
-            <ul class="tags small"><li>Next.js 16</li><li>Supabase Auth</li><li>PostgreSQL</li><li>RLS</li><li>Tailwind</li></ul>
+            <ul class="tags small"><li>Next.js 16</li><li>Supabase Auth</li><li>PostgreSQL</li><li>RLS</li><li>Tailwind</li><li>GA4</li></ul>
             <a class="project-link" href="https://portal.irvingnepalfc.com" target="_blank" rel="noopener">Open portal <i class="bi bi-arrow-up-right"></i></a>
           </article>
 
@@ -407,9 +408,10 @@
                 <li>Webhooks keep payment status in sync with the database</li>
                 <li>Admins convert a paid registration into a portal account in one click</li>
                 <li>Club shop checkout built on the same Stripe backend</li>
+                <li>Resend email alert to the club for every new registration and contact message, designed so a failed email never blocks the visitor</li>
               </ul>
             </details>
-            <ul class="tags small"><li>Stripe Checkout</li><li>Webhooks</li><li>Invoices</li><li>Next.js API routes</li></ul>
+            <ul class="tags small"><li>Stripe Checkout</li><li>Webhooks</li><li>Invoices</li><li>Resend</li><li>Next.js API routes</li></ul>
             <a class="project-link" href="https://irvingnepalfc.com" target="_blank" rel="noopener">Try the flow <i class="bi bi-arrow-up-right"></i></a>
           </article>
 
@@ -466,6 +468,7 @@
           <li><time>Sep 23</time><h4>Paid registration</h4><p>Join form, Stripe Checkout, automatic invoices, and account conversion.</p></li>
           <li><time>Sep 24</time><h4>Brand &amp; graphics</h4><p>New crest launch, match center redesign, and auto-generated score graphics.</p></li>
           <li><time>Sep 26 – Oct 3</time><h4>Engagement</h4><p>SEO, contact form, newsletter signup, and an admin Messages inbox.</p></li>
+          <li><time>Oct 19 – Nov 26</time><h4>Launch-ready</h4><p>Email alerts, full documentation with screenshots, GA4, and Search Console.</p></li>
         </ol>
       </div>
     </section>
